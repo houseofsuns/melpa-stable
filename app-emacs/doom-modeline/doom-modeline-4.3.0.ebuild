@@ -20,7 +20,9 @@ KEYWORDS="~amd64 ~x86"
 
 DEPEND="app-emacs/compat
 	app-emacs/nerd-icons
-	app-emacs/shrink-path"
+	app-emacs/shrink-path
+	app-emacs/timeout"
 RDEPEND="app-emacs/compat
 	app-emacs/nerd-icons
-	app-emacs/shrink-path"
+	app-emacs/shrink-path
+	app-emacs/timeout"
