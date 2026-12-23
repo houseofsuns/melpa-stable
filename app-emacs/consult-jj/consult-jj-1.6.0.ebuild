@@ -5,18 +5,20 @@ EAPI=8
 
 REPO_URI="https://stable.melpa.org/packages/"
 SOURCE_TYPE="tar"
-REALNAME="org-autolist"
+REALNAME="consult-jj"
 DIGEST_SOURCES="yes"
 
 inherit g-sorcery gs-elpa
 
-DESCRIPTION="Improved list management in org-mode"
+DESCRIPTION="Browse Jujutsu changes with Consult"
 
-HOMEPAGE="https://github.com/calvinwyoung/org-autolist"
+HOMEPAGE="https://github.com/lanceberge/consult-jj"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
 
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 
-DEPEND=""
-RDEPEND=""
+DEPEND="app-emacs/consult
+	app-emacs/transient"
+RDEPEND="app-emacs/consult
+	app-emacs/transient"
