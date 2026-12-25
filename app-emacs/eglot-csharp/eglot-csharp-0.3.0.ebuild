@@ -19,6 +19,8 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 
 DEPEND="app-emacs/eglot
-	app-emacs/jsonrpc"
+	app-emacs/jsonrpc
+	app-emacs/web-mode"
 RDEPEND="app-emacs/eglot
-	app-emacs/jsonrpc"
+	app-emacs/jsonrpc
+	app-emacs/web-mode"
