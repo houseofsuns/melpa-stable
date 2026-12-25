@@ -1,13 +1,13 @@
 BDEPEND=>=app-editors/emacs-26.3:*
 DEFINED_PHASES=compile configure info install postinst postrm prepare setup test unpack
-DEPEND=app-emacs/http-server app-emacs/elisp-refs app-emacs/magit-section
-DESCRIPTION=Lets your agent talk to Emacs
+DEPEND=app-emacs/msgpack app-emacs/tramp
+DESCRIPTION=TRAMP backend using RPC
 EAPI=8
-HOMEPAGE=https://codeberg.org/martenlienen/emcp
+HOMEPAGE=https://github.com/ArthurHeymans/emacs-tramp-rpc
 INHERIT=g-sorcery gs-elpa
 KEYWORDS=~amd64 ~x86
-RDEPEND=app-emacs/http-server app-emacs/elisp-refs app-emacs/magit-section >=app-editors/emacs-26.3:*
+RDEPEND=app-emacs/msgpack app-emacs/tramp >=app-editors/emacs-26.3:*
 SLOT=0
-SRC_URI=https://stable.melpa.org/packages/emcp-0.3.0.tar
+SRC_URI=https://stable.melpa.org/packages/tramp-rpc-0.17.0.tar
 _eclasses_=g-sorcery	692c9ad583c66d03e7c0e8b3b106a435	elisp-common	0ea9a0d3bc26353e1642c73560a24fdf	elisp	a37bfc35b86403c770beebbd71661c30	gs-elpa	df4b672ca6bb8e009e294018c3bee8bf
-_md5_=8eb7cb2f18254942820b2efdecec036a
+_md5_=74c9c66bf8dee075c1024d0cc8718d77
